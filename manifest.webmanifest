@@ -1,0 +1,19 @@
+{
+  "name": "Mundo en 1 Minuto",
+  "short_name": "Mundo 1 Min",
+  "description": "Noticias, historia y curiosidades en un minuto.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#081227",
+  "theme_color": "#081227",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

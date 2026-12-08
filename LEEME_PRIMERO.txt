@@ -1,0 +1,30 @@
+MUNDO EN 1 MINUTO — PROTOTIPO PWA
+
+Este paquete contiene una primera versión instalable como aplicación web progresiva.
+Incluye:
+- Panel móvil en español.
+- Radar demostrativo y categorías.
+- Búsqueda y filtros.
+- Favoritos guardados localmente.
+- Generador de borradores.
+- Manifest, icono y caché básica para uso sin conexión.
+
+IMPORTANTE:
+Los contenidos del radar son ejemplos demostrativos. Esta versión todavía NO consulta noticias en vivo, no verifica acontecimientos automáticamente y no publica en redes sociales.
+
+CÓMO USARLO DESDE TU ANDROID:
+1. Para instalarlo como PWA, primero hay que publicar estos archivos en un alojamiento HTTPS.
+2. Puedes hacerlo desde el navegador del teléfono usando un servicio de alojamiento estático como Netlify o GitHub Pages.
+3. Una vez publicada la web, ábrela en Chrome.
+4. Abre el menú de Chrome (tres puntos) y selecciona "Instalar aplicación" o "Añadir a pantalla de inicio", según lo que aparezca.
+5. La aplicación aparecerá en tu pantalla de inicio.
+
+NOTA:
+Abrir index.html directamente desde el ZIP permite revisar parte de la interfaz, pero no habilita la instalación PWA completa: el manifest y el service worker requieren HTTPS o localhost.
+
+SIGUIENTE DESARROLLO:
+- Publicar la PWA en HTTPS.
+- Conectar fuentes RSS/APIs mediante un backend seguro.
+- Añadir búsqueda y deduplicación de noticias reales.
+- Añadir verificación y resúmenes con IA.
+- Preparar compilación Android en la nube para generar un APK.
